@@ -40,7 +40,7 @@ function createCard(project, index) {
     const a = document.createElement("a");
     a.className = "card__link";
     a.href = project.link;
-    a.target = "_blank";
+    a.target = project.linkTarget || "_blank";
     a.rel = "noopener";
     a.textContent = project.linkText || "View Project";
     body.appendChild(a);
@@ -85,3 +85,9 @@ document.getElementById("explore-btn").addEventListener("click", () => {
 
 // Footer year
 document.getElementById("year").textContent = new Date().getFullYear();
+
+// Keep the selected-work count in sync when projects are added.
+const projectCount = document.getElementById("project-count");
+if (projectCount && Array.isArray(projects)) {
+  projectCount.textContent = `01 — ${String(projects.length).padStart(2, "0")}`;
+}

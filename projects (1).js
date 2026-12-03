@@ -12,6 +12,7 @@
     image       - path to an image, e.g. "images/my-project.png" (leave "" for a blank placeholder)
     imageAlt    - short description of the image for screen readers (optional)
     link        - URL to the case study / Figma / live site (leave "" to hide the button)
+    linkTarget  - optional "_self" for a page within this portfolio
     linkText    - button label (optional, defaults to "View Project")
 */
 const projects = [
@@ -61,6 +62,16 @@ const projects = [
     image: "images/designpackaging.png",
     imageAlt: "Package design website concept",
     link: "",
+    linkText: "View Project"
+  },
+  {
+    title: "Poster Design Collection",
+    role: "Graphic Design / Posters & Menus",
+    description: "A collection of my poster and menu designs exploring typography, color, and layout. Browse the gallery to take a closer look at each design.",
+    image: "posters/typography-poster-1.jpg",
+    imageAlt: "Courier New typography poster from my poster design collection",
+    link: "posters.html",
+    linkTarget: "_self",
     linkText: "View Project"
   }
 ];
